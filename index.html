@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WV Fácil — Downloads</title>
+<meta name="description" content="Baixe o WV Fácil: aplicativo de encomendas da portaria para Android e a Central opcional para Windows.">
+<link rel="icon" href="icone.png">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--ink:#16212e;--mute:#5b6a7a;--line:#d6dde6;--azul:#1565c0;--escuro:#183B63;--verde:#1f6b3a;--verdeb:#d9f0e1;--amar:#7a5200;--amarb:#fff3cd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#183B63,#2878D0);color:#fff;padding:28px 18px 34px}
+header .in,main{max-width:900px;margin:0 auto}
+header .marca{display:flex;align-items:center;gap:14px}
+header img{width:56px;height:56px;border-radius:14px;background:#fff}
+header h1{margin:0;font-size:28px}
+header p{margin:10px 0 0;font-size:17px;opacity:.92;max-width:640px}
+main{padding:0 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:16px}
+.card.destaque{margin-top:-18px;box-shadow:0 6px 20px rgba(24,59,99,.12)}
+h2{margin:0 0 6px;font-size:21px}
+h3{margin:18px 0 6px;font-size:16px}
+.mut{color:var(--mute);font-size:14px}
+.btn{display:inline-block;background:var(--azul);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px;font-size:17px;margin:12px 0 4px}
+.btn.sec{background:#5f6b76}
+.btn[aria-disabled=true]{background:#9aa6b2;pointer-events:none}
+.info{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0}
+.info div{min-width:110px}.info b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+ol,ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+.nota{background:var(--amarb);color:var(--amar);border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+.ok{background:var(--verdeb);color:var(--verde);border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+code,.hash{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:#f2f4f7;border-radius:5px;padding:2px 5px;word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.suspensa{color:#b3261e;font-weight:600}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--azul)}
+footer{max-width:900px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-size:13px}
+#erro{display:none}
+@media (max-width:560px){header h1{font-size:23px}.btn{display:block;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="marca"><img src="icone.png" alt=""><h1>WV Fácil</h1></div>
+  <p>Controle de encomendas da portaria: registra o pacote, avisa o morador e confirma a retirada. Funciona no celular, mesmo sem computador.</p>
+</div></header>
+
+<main>
+<div class="nota" id="erro" role="alert">Não foi possível carregar as versões agora. Confira a internet e recarregue a página.</div>
+
+<section class="card destaque" id="android">
+  <h2>📱 Aplicativo para Android</h2>
+  <p>É o principal: instale nos celulares da portaria. Ele sozinho já funciona. Depois de instalado, ele avisa e se atualiza sozinho quando sair versão nova.</p>
+  <div class="info">
+    <div><b>Versão</b><span data-a="versao">—</span></div>
+    <div><b>Publicada em</b><span data-a="data">—</span></div>
+    <div><b>Tamanho</b><span data-a="tamanho">—</span></div>
+    <div><b>Precisa</b>Android 8 ou mais novo</div>
+  </div>
+  <a class="btn" id="baixar-android" href="#" aria-disabled="true">Baixar para Android</a>
+  <div data-a="novidades"></div>
+  <h3>Como instalar</h3>
+  <ol>
+    <li>Abra esta página <b>no próprio celular</b> e toque em <b>Baixar para Android</b>.</li>
+    <li>Quando o download terminar, toque no arquivo baixado.</li>
+    <li>Se o Android perguntar, permita instalar aplicativos <b>desta fonte</b> (o navegador). É só desta vez.</li>
+    <li>Toque em <b>Instalar</b> e depois em <b>Abrir</b>.</li>
+  </ol>
+  <p class="mut">Se aparecer um aviso do Play Protect, toque em <b>Mais detalhes</b> → <b>Instalar assim mesmo</b>: o WV Fácil é distribuído direto por aqui, sem a Play Store.</p>
+</section>
+
+<section class="card" id="central">
+  <h2>🖥️ Central para Windows <span class="mut">(opcional)</span></h2>
+  <div class="ok"><b>Você não precisa da Central para começar.</b> O aplicativo funciona sozinho em um celular. A Central serve para quem quer
+    <b>vários celulares com os mesmos dados</b>, o <b>aplicativo do iPhone</b>, o painel de administração no computador e backup automático no PC da portaria.</div>
+  <div class="info">
+    <div><b>Versão</b><span data-c="versao">—</span></div>
+    <div><b>Publicada em</b><span data-c="data">—</span></div>
+    <div><b>Tamanho</b><span data-c="tamanho">—</span></div>
+  </div>
+  <a class="btn sec" id="baixar-central" href="#" aria-disabled="true">Baixar a Central (Windows)</a>
+  <div data-c="novidades"></div>
+  <h3>Requisitos</h3>
+  <ul>
+    <li>Windows 10 ou 11, 64 bits, com acesso de administrador.</li>
+    <li>4 GB de memória e 2 GB livres no disco.</li>
+    <li>O computador e os celulares na mesma rede Wi-Fi. Não precisa instalar mais nada: tudo vem no pacote.</li>
+  </ul>
+  <h3>Como instalar</h3>
+  <ol>
+    <li>Baixe o arquivo <b>.zip</b> e <b>extraia tudo</b> (botão direito → <i>Extrair tudo…</i>). Não rode de dentro do .zip.</li>
+    <li>Abra a pasta extraída e dê dois cliques em <b>Instalar WV Facil</b>.</li>
+    <li>Siga a janela. No fim, o painel abre sozinho no navegador.</li>
+  </ol>
+  <div class="nota">O Windows pode mostrar <b>“O Windows protegeu o computador”</b> (SmartScreen), porque o instalador é novo e não vem da Microsoft Store.
+    Clique em <b>Mais informações</b> → <b>Executar assim mesmo</b>. Se quiser conferir que o arquivo é o original, veja “Segurança” abaixo.</div>
+  <p class="mut">Já tem a Central? Ela avisa sozinha no painel quando há versão nova e se atualiza com um clique, com backup antes e volta automática se algo der errado.</p>
+</section>
+
+<section class="card" id="seguranca">
+  <h2>🔒 Segurança do download</h2>
+  <p>Cada arquivo tem uma “impressão digital” (SHA-256). O aplicativo confere sozinho antes de atualizar e só aceita versões assinadas com a mesma assinatura digital do WV Fácil.</p>
+  <p>Para conferir no Windows, abra o PowerShell na pasta do arquivo e rode <code>Get-FileHash .\NOME-DO-ARQUIVO</code>. O resultado tem de ser igual ao daqui (maiúsculas ou minúsculas tanto faz):</p>
+  <ul>
+    <li>Android: <span class="hash" data-a="sha">—</span></li>
+    <li>Central: <span class="hash" data-c="sha">—</span></li>
+  </ul>
+</section>
+
+<section class="card" id="historico">
+  <h2>🗂️ Versões anteriores</h2>
+  <p class="mut">Para consulta. Instale sempre a versão mais nova (acima). Versões marcadas como suspensas não devem ser instaladas.</p>
+  <details><summary>Android</summary><div data-h="android"></div></details>
+  <details><summary>Central</summary><div data-h="central"></div></details>
+</section>
+</main>
+<footer>WV Fácil · <span id="publicado"></span></footer>
+
+<script>
+(function () {
+  function txt(sel, v) { document.querySelectorAll(sel).forEach(function (e) { e.textContent = v; }); }
+  function data(s) {
+    if (!s) return "—";
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s);
+    return m ? m[3] + "/" + m[2] + "/" + m[1] : s;
+  }
+  function tamanho(b) {
+    if (!b) return "—";
+    var mb = b / 1000000;
+    return (mb >= 10 ? mb.toFixed(1) : mb.toFixed(2)).replace(".", ",") + " MB";
+  }
+  function lista(arr) {
+    var d = document.createElement("div");
+    if (!arr || !arr.length) return d;
+    var h = document.createElement("h3"); h.textContent = "Novidades"; d.appendChild(h);
+    var ul = document.createElement("ul");
+    arr.forEach(function (n) { var li = document.createElement("li"); li.textContent = n; ul.appendChild(li); });
+    d.appendChild(ul); return d;
+  }
+  function preencher(prefixo, botao, v) {
+    if (!v) return;
+    txt("[data-" + prefixo + "=versao]", v.versaoNome);
+    txt("[data-" + prefixo + "=data]", data(v.data));
+    txt("[data-" + prefixo + "=tamanho]", tamanho(v.tamanho));
+    txt("[data-" + prefixo + "=sha]", v.sha256);
+    var nov = document.querySelector("[data-" + prefixo + "=novidades]");
+    nov.textContent = ""; nov.appendChild(lista(v.novidades));
+    if (v.suspensa) {
+      var p = document.createElement("p"); p.className = "suspensa";
+      p.textContent = "Esta versão foi suspensa e não deve ser instalada." + (v.aviso ? " " + v.aviso : "");
+      nov.appendChild(p); return;
+    }
+    if (/^https:\/\//.test(v.url)) { botao.href = v.url; botao.removeAttribute("aria-disabled"); }
+  }
+  function historico(alvo, canal) {
+    var el = document.querySelector("[data-h=" + alvo + "]");
+    var itens = (canal && canal.historico) || [];
+    if (!itens.length) { el.innerHTML = '<p class="mut">Nenhuma versão anterior.</p>'; return; }
+    var t = document.createElement("table");
+    t.innerHTML = "<thead><tr><th>Versão</th><th>Data</th><th>Tamanho</th><th>SHA-256</th></tr></thead>";
+    var tb = document.createElement("tbody");
+    itens.forEach(function (v) {
+      var tr = document.createElement("tr");
+      var c1 = document.createElement("td");
+      if (v.suspensa || !/^https:\/\//.test(v.url)) { c1.textContent = v.versaoNome + (v.suspensa ? " (suspensa)" : ""); if (v.suspensa) c1.className = "suspensa"; }
+      else { var a = document.createElement("a"); a.href = v.url; a.textContent = v.versaoNome; c1.appendChild(a); }
+      var c2 = document.createElement("td"); c2.textContent = data(v.data);
+      var c3 = document.createElement("td"); c3.textContent = tamanho(v.tamanho);
+      var c4 = document.createElement("td"); var s = document.createElement("span"); s.className = "hash"; s.textContent = v.sha256; c4.appendChild(s);
+      [c1, c2, c3, c4].forEach(function (c) { tr.appendChild(c); });
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb); el.textContent = ""; el.appendChild(t);
+  }
+  fetch("versoes.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (m) {
+      preencher("a", document.getElementById("baixar-android"), m.android && m.android.atual);
+      preencher("c", document.getElementById("baixar-central"), m.central && m.central.atual);
+      historico("android", m.android); historico("central", m.central);
+      document.getElementById("publicado").textContent = "Atualizado em " + data(m.publicadoEm);
+    })
+    .catch(function () { document.getElementById("erro").style.display = "block"; });
+})();
+</script>
+</body>
+</html>
