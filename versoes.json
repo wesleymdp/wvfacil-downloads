@@ -1,49 +1,105 @@
 {
     "formato":  1,
     "produto":  "WV Fácil",
-    "publicadoEm":  "2026-12-10T21:13:18-03:00",
+    "publicadoEm":  "2026-12-11T09:04:32-03:00",
     "android":  {
                     "atual":  {
-                                  "versaoNome":  "1.7.0",
-                                  "versaoCodigo":  8,
-                                  "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/android-1.7.0/WV-Facil-1.7.0.apk",
-                                  "sha256":  "ef8537d18dc39ceb95a1756c2ddbada42327081b78d63ca13c3b362b43e64d37",
-                                  "tamanho":  83307246,
-                                  "data":  "2026-12-10",
+                                  "versaoNome":  "1.8.0",
+                                  "versaoCodigo":  9,
+                                  "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/android-1.8.0/WV-Facil-1.8.0.apk",
+                                  "sha256":  "a357af150375b61d4d019c80e5cb2bd8c212900b305fe1261c644aa605e43c3f",
+                                  "tamanho":  83356398,
+                                  "data":  "2026-12-11",
                                   "novidades":  [
-                                                    "Atualização automática pela internet: o aplicativo avisa e se atualiza sozinho",
-                                                    "Novo nome: WV Fácil",
-                                                    "O condomínio escolhe como chama: Torre, Bloco, Prédio ou Quadra",
-                                                    "Central: atualização pelo painel, com backup antes e volta automática se der errado"
+                                                    "Relatório de um dia ou de um período (de uma data a outra)",
+                                                    "Relatório de um, vários ou todos os apartamentos",
+                                                    "Tela \"O que mudou\" depois de atualizar e histórico das versões"
+                                                ],
+                                  "melhorias":  [
+                                                    "A impressão do relatório mostra o período e os apartamentos escolhidos",
+                                                    "O painel da Central também imprime o relatório"
+                                                ],
+                                  "correcoes":  [
+                                                    "Período inválido agora é avisado",
+                                                    "No iPhone, a escolha de Torre/Bloco não passa mais da tela"
                                                 ],
                                   "suspensa":  false,
                                   "aviso":  ""
                               },
                     "historico":  [
+                                      {
+                                          "versaoNome":  "1.7.0",
+                                          "versaoCodigo":  8,
+                                          "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/android-1.7.0/WV-Facil-1.7.0.apk",
+                                          "sha256":  "ef8537d18dc39ceb95a1756c2ddbada42327081b78d63ca13c3b362b43e64d37",
+                                          "tamanho":  83307246,
+                                          "data":  "2026-12-10",
+                                          "novidades":  [
+                                                            "Atualização automática pela internet: o aplicativo avisa e se atualiza sozinho",
+                                                            "Novo nome: WV Fácil",
+                                                            "O condomínio escolhe como chama: Torre, Bloco, Prédio ou Quadra",
+                                                            "Central: atualização pelo painel, com backup antes e volta automática se der errado"
+                                                        ],
+                                          "melhorias":  [
 
+                                                        ],
+                                          "correcoes":  [
+
+                                                        ],
+                                          "suspensa":  false,
+                                          "aviso":  ""
+                                      }
                                   ],
                     "minimoCodigo":  0,
                     "minimaVersao":  ""
                 },
     "central":  {
                     "atual":  {
-                                  "versaoNome":  "1.7.0",
+                                  "versaoNome":  "1.8.0",
                                   "versaoCodigo":  0,
-                                  "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/central-1.7.0/WV-Facil-Central-1.7.0.zip",
-                                  "sha256":  "fd477511c3f918d3a630ce3b5e1616e98a025142c5eea2c80a12628732d1cf3a",
-                                  "tamanho":  170260760,
-                                  "data":  "2026-12-10",
+                                  "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/central-1.8.0/WV-Facil-Central-1.8.0.zip",
+                                  "sha256":  "6a91ad21a82f8c5a12b21152ae4b9da5d693cfc34b30d8717ef781b6c0e5f58b",
+                                  "tamanho":  170323311,
+                                  "data":  "2026-12-11",
                                   "novidades":  [
-                                                    "Atualização automática pela internet: o aplicativo avisa e se atualiza sozinho",
-                                                    "Novo nome: WV Fácil",
-                                                    "O condomínio escolhe como chama: Torre, Bloco, Prédio ou Quadra",
-                                                    "Central: atualização pelo painel, com backup antes e volta automática se der errado"
+                                                    "Relatório de um dia ou de um período (de uma data a outra)",
+                                                    "Relatório de um, vários ou todos os apartamentos",
+                                                    "Tela \"O que mudou\" depois de atualizar e histórico das versões"
+                                                ],
+                                  "melhorias":  [
+                                                    "A impressão do relatório mostra o período e os apartamentos escolhidos",
+                                                    "O painel da Central também imprime o relatório"
+                                                ],
+                                  "correcoes":  [
+                                                    "Período inválido agora é avisado",
+                                                    "No iPhone, a escolha de Torre/Bloco não passa mais da tela"
                                                 ],
                                   "suspensa":  false,
                                   "aviso":  ""
                               },
                     "historico":  [
+                                      {
+                                          "versaoNome":  "1.7.0",
+                                          "versaoCodigo":  0,
+                                          "url":  "https://github.com/wesleymdp/wvfacil-downloads/releases/download/central-1.7.0/WV-Facil-Central-1.7.0.zip",
+                                          "sha256":  "fd477511c3f918d3a630ce3b5e1616e98a025142c5eea2c80a12628732d1cf3a",
+                                          "tamanho":  170260760,
+                                          "data":  "2026-12-10",
+                                          "novidades":  [
+                                                            "Atualização automática pela internet: o aplicativo avisa e se atualiza sozinho",
+                                                            "Novo nome: WV Fácil",
+                                                            "O condomínio escolhe como chama: Torre, Bloco, Prédio ou Quadra",
+                                                            "Central: atualização pelo painel, com backup antes e volta automática se der errado"
+                                                        ],
+                                          "melhorias":  [
 
+                                                        ],
+                                          "correcoes":  [
+
+                                                        ],
+                                          "suspensa":  false,
+                                          "aviso":  ""
+                                      }
                                   ],
                     "minimoCodigo":  0,
                     "minimaVersao":  ""

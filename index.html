@@ -129,13 +129,17 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-
     var mb = b / 1000000;
     return (mb >= 10 ? mb.toFixed(1) : mb.toFixed(2)).replace(".", ",") + " MB";
   }
-  function lista(arr) {
+  function lista(v) {
     var d = document.createElement("div");
-    if (!arr || !arr.length) return d;
-    var h = document.createElement("h3"); h.textContent = "Novidades"; d.appendChild(h);
-    var ul = document.createElement("ul");
-    arr.forEach(function (n) { var li = document.createElement("li"); li.textContent = n; ul.appendChild(li); });
-    d.appendChild(ul); return d;
+    [["Novidades", v.novidades], ["Melhorias", v.melhorias], ["Correções", v.correcoes]].forEach(function (s) {
+      var arr = (s[1] || []).filter(function (n) { return n && n.trim(); });
+      if (!arr.length) return;
+      var h = document.createElement("h3"); h.textContent = s[0]; d.appendChild(h);
+      var ul = document.createElement("ul");
+      arr.forEach(function (n) { var li = document.createElement("li"); li.textContent = n; ul.appendChild(li); });
+      d.appendChild(ul);
+    });
+    return d;
   }
   function preencher(prefixo, botao, v) {
     if (!v) return;
@@ -144,7 +148,7 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-
     txt("[data-" + prefixo + "=tamanho]", tamanho(v.tamanho));
     txt("[data-" + prefixo + "=sha]", v.sha256);
     var nov = document.querySelector("[data-" + prefixo + "=novidades]");
-    nov.textContent = ""; nov.appendChild(lista(v.novidades));
+    nov.textContent = ""; nov.appendChild(lista(v));
     if (v.suspensa) {
       var p = document.createElement("p"); p.className = "suspensa";
       p.textContent = "Esta versão foi suspensa e não deve ser instalada." + (v.aviso ? " " + v.aviso : "");
